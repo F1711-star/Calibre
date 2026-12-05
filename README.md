@@ -48,7 +48,7 @@ Tous avec le mot de passe `password123` :
 # 1) Cloner et configurer
 git clone <repo> calibre
 cd calibre
-cp .env.example .env
+cp .env.example apps/api/src/.env
 
 # 2) Installer les dépendances
 corepack enable && corepack prepare pnpm@latest --activate
